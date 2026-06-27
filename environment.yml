@@ -1,0 +1,25 @@
+name: fire-risk
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - scipy
+  - scikit-learn>=1.6
+  - xgboost
+  - lightgbm
+  - shap
+  - duckdb
+  - geopandas
+  - shapely
+  - folium
+  - branca
+  - matplotlib
+  - openpyxl
+  - xlsxwriter
+  - pyarrow
+  - tqdm
+  - jupyter
+  - ipykernel
+  - papermill
